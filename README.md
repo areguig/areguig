@@ -58,5 +58,5 @@ Self-hosting, retro handhelds, and old cars that stay on the road.
 
 <p align="center">
   <sub><i>"If you think good architecture is expensive, try bad architecture."</i></sub><br>
-  <sub><a href="https://areguig.github.io">areguig.github.io</a> · <a href="https://www.linkedin.com/in/areguig/">LinkedIn</a></sub>
+ <sub><a href="https://hacklee.dev">hacklee.dev</a> . <a href="https://areguig.github.io">areguig.github.io</a> · <a href="https://www.linkedin.com/in/areguig/">LinkedIn</a></sub>
 </p>
